@@ -9,36 +9,41 @@
   * { box-sizing:border-box; margin:0; padding:0; }
   body {
     background:var(--bg); color:var(--fg);
-    font:13px/1.3 -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font:0.875rem/1.3 -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
     -webkit-font-smoothing:antialiased;
   }
   [hidden] { display:none !important; }
 
-  .layout { display:grid; grid-template-columns:minmax(300px, 34%) minmax(0, 1fr); align-items:start; }
+  .layout { display:grid; grid-template-columns:30% minmax(0, 1fr); column-gap:40px; align-items:start; }
 
   /* Sidebar */
-  aside { position:sticky; top:0; max-height:100vh; overflow:auto; padding:20px 30px 40px 22px; }
-  .item { display:block; width:135px; height:82px; padding:4px 0 4px 0; margin:0 0 10px 0; color:inherit; text-decoration:none; transition:background .15s; }
+  aside { position:sticky; top:0; height:100vh; overflow:auto; display:flex; flex-direction:column; padding:20px 30px 30px 22px; }
+  nav { flex:none; margin-bottom:56px; }
+  .item { display:block; width:146px; height:88px; padding:4px 0 4px 0; margin:0 0 10px 0; color:inherit; text-decoration:none; transition:background .15s; }
   .item:hover, .item:focus-visible, .item.active { background:var(--hover); outline:none; }
   .item span { display:block; }
 
-  .info { margin-top:56px; max-width:320px; }
-  .info h3 { font-weight:400; margin-bottom:10px; }
+  .info { margin-top:auto; }
+  .info h3 { font-size:inherit; font-weight:400; margin-bottom:10px; }
   .info .body { padding-left:21px; margin-bottom:12px; }
   .info .body p + p { margin-top:17px; }
+  .info ul { list-style:none; }
+  .info li { position:relative; padding-left:14px; }
+  .info li::before { content:"•"; position:absolute; left:0; }
 
   /* Content */
-  .content { padding:30px 40px 80px 0; max-width:740px; }
+  .content { width:100%; padding:30px 22px 80px 0; }
   .content p + p { margin-top:17px; }
   .shot { display:block; width:76%; height:auto; margin:56px auto; }
-  .decision { display:grid; grid-template-columns:188px 1fr; gap:0; margin-top:56px; }
-  .decision h4 { font-size:13px; font-weight:600; }
+  .shot.wide { width:100%; margin-top:0; }
+  .decision { display:grid; grid-template-columns:200px 1fr; gap:0; margin-top:56px; }
+  .decision h4 { font-size:inherit; font-weight:600; }
 
   .back { display:none; }
   @media (max-width:800px) {
     .layout { display:block; }
-    aside { position:static; max-height:none; padding:20px 22px; }
-    .content { padding:0 22px 60px; }
+    aside { position:static; height:auto; padding:20px 22px; }
+    .content { width:auto; margin:0; padding:0 22px 60px; }
     .shot { width:100%; }
     .decision { grid-template-columns:1fr; gap:8px; }
   }
@@ -67,6 +72,46 @@
       <h3>What I Did</h3>
       <div class="body">
         <p>Contributed to the Marketing Insights module as part of a cross-functional design team, working alongside a Senior Designer. Responsible for UI design, user journey mapping, component creation, and design documentation.</p>
+      </div>
+    </div>
+    <div class="info" data-slug="song-workbench" hidden>
+      <h3>Duration</h3>
+      <div class="body"><p>6 months (ongoing)</p></div>
+      <h3>Overview</h3>
+      <div class="body">
+        <p>A unified, AI-native marketing platform connecting strategy, content creation, and delivery in one place, designed for enterprise marketing teams.</p>
+      </div>
+      <h3>What I Did</h3>
+      <div class="body">
+        <p>Independently led end-to-end design for the Briefing and Marketing Insights journeys, owning user flows and interface design. Worked closely with PMs and engineers, and contributed to building a shared component library.</p>
+      </div>
+    </div>
+    <div class="info" data-slug="applicare" hidden>
+      <h3>Duration</h3>
+      <div class="body"><p>9-week rapid design sprint</p></div>
+      <h3>Overview</h3>
+      <div class="body">
+        <p>A home appliance monitoring system using digital twin technology to track real-time usage and health status.</p>
+      </div>
+      <h3>What I Did</h3>
+      <div class="body">
+        <ul>
+          <li>Visual Direction</li>
+          <li>Brand Identity</li>
+          <li>User Interface Design</li>
+        </ul>
+      </div>
+    </div>
+    <div class="info" data-slug="bestbuy-ai-workbench" hidden>
+      <h3>Duration</h3>
+      <div class="body"><p>3 months</p></div>
+      <h3>Overview</h3>
+      <div class="body">
+        <p>A retail-focused AI workbench designed to surface growth opportunities and accelerate data-driven decision making for marketing teams. Built as a white-label solution, the platform integrates AI-powered insights into existing retail workflows. Helping teams move faster without sacrificing strategic depth.</p>
+      </div>
+      <h3>What I Did</h3>
+      <div class="body">
+        <p>UI Designer. Responsible for interface design across key modules, working closely with product and engineering teams.</p>
       </div>
     </div>
   </aside>
@@ -98,6 +143,13 @@
 
       <img class="shot" src="Assets/UMP/UMP%20platform.png" alt="Insight Review Board">
       <img class="shot" src="Assets/UMP/UMP%20platform.png" alt="Unified Marketing Platform">
+    </article>
+    <article data-slug="bestbuy-ai-workbench" hidden>
+      <p>Discovering High-Growth Opportunities with Platform</p>
+    </article>
+    <article data-slug="applicare" hidden>
+      <img class="shot wide" src="Assets/AppliCare/AppliCarewiewframes.jpg" alt="AppliCare wireframes">
+      <img class="shot wide" src="Assets/AppliCare/AppliCareResults.jpg" alt="AppliCare results">
     </article>
   </section>
 </div>
