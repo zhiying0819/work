@@ -9,43 +9,45 @@
   * { box-sizing:border-box; margin:0; padding:0; }
   body {
     background:var(--bg); color:var(--fg);
-    font:0.875rem/1.3 -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font:1rem/1.3 -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
     -webkit-font-smoothing:antialiased;
   }
   [hidden] { display:none !important; }
 
-  .layout { display:grid; grid-template-columns:30% minmax(0, 1fr); column-gap:40px; align-items:start; }
+  .layout { display:grid; grid-template-columns:30% minmax(0, 1fr); column-gap:2.5rem; align-items:start; }
 
   /* Sidebar */
-  aside { position:sticky; top:0; height:100vh; overflow:auto; display:flex; flex-direction:column; padding:20px 30px 30px 22px; }
-  nav { flex:none; margin-bottom:56px; }
-  .item { display:block; width:146px; height:88px; padding:4px 0 4px 0; margin:0 0 10px 0; color:inherit; text-decoration:none; transition:background .15s; }
+  aside { position:sticky; top:0; height:100vh; overflow:auto; display:flex; flex-direction:column; padding:1.25rem 1.875rem 1.875rem 1.375rem; }
+  nav { flex:none; margin-bottom:3.5rem; }
+  .item { display:block; width:12rem; height:6rem; padding:0.25rem 0 0.25rem 0; margin:0 0 0.625rem 0; color:inherit; text-decoration:none; transition:background .15s; }
   .item:hover, .item:focus-visible, .item.active { background:var(--hover); outline:none; }
   .item span { display:block; }
 
   .info { margin-top:auto; }
-  .info h3 { font-size:inherit; font-weight:400; margin-bottom:10px; }
-  .info .body { padding-left:21px; margin-bottom:12px; }
-  .info .body p + p { margin-top:17px; }
+  .info h3 { font-size:inherit; font-weight:400; margin-bottom:0.625rem; }
+  .info .body { padding-left:1.3125rem; margin-bottom:0.75rem; }
+  .info .body p + p { margin-top:1.0625rem; }
   .info ul { list-style:none; }
-  .info li { position:relative; padding-left:14px; }
+  .info li { position:relative; padding-left:0.875rem; }
   .info li::before { content:"•"; position:absolute; left:0; }
 
   /* Content */
-  .content { width:100%; padding:30px 22px 80px 0; }
-  .content p + p { margin-top:17px; }
-  .shot { display:block; width:76%; height:auto; margin:56px auto; }
+  .content { width:100%; padding:1.875rem 1.375rem 5rem 0; }
+  .content p + p { margin-top:1.0625rem; }
+  .shot { display:block; width:76%; height:auto; margin:3.5rem auto; }
   .shot.wide { width:100%; margin-top:0; }
-  .decision { display:grid; grid-template-columns:200px 1fr; gap:0; margin-top:56px; }
+  .story a { color:inherit; }
+  .story { max-width:53.75rem; margin-bottom:3.5rem; }
+  .decision { display:grid; grid-template-columns:12.5rem 1fr; gap:0; margin-top:3.5rem; }
   .decision h4 { font-size:inherit; font-weight:600; }
 
   .back { display:none; }
-  @media (max-width:800px) {
+  @media (max-width:50rem) {
     .layout { display:block; }
-    aside { position:static; height:auto; padding:20px 22px; }
-    .content { width:auto; margin:0; padding:0 22px 60px; }
+    aside { position:static; height:auto; padding:1.25rem 1.375rem; }
+    .content { width:auto; margin:0; padding:0 1.375rem 3.75rem; }
     .shot { width:100%; }
-    .decision { grid-template-columns:1fr; gap:8px; }
+    .decision { grid-template-columns:1fr; gap:0.5rem; }
   }
 </style>
 </head>
@@ -54,7 +56,7 @@
 <div class="layout">
   <aside>
     <nav>
-      <a class="item" data-slug="unified-marketing-platform" href="#/unified-marketing-platform"><span>1</span><span>Unified Marketing<br>Platform</span><span>2025</span></a>
+      <a class="item" data-slug="unified-marketing-platform" href="#/unified-marketing-platform"><span>1</span><span>Unified Marketing Platform</span><span>2025</span></a>
       <a class="item" data-slug="song-workbench" href="#/song-workbench"><span>2</span><span>Song Workbench</span><span>2026</span></a>
       <a class="item" data-slug="bestbuy-ai-workbench" href="#/bestbuy-ai-workbench"><span>3</span><span>BestBuy AI Workbench</span><span>2025</span></a>
       <a class="item" data-slug="applicare" href="#/applicare"><span>4</span><span>AppliCare</span><span>2024</span></a>
@@ -145,11 +147,28 @@
       <img class="shot" src="Assets/UMP/UMP%20platform.png" alt="Unified Marketing Platform">
     </article>
     <article data-slug="bestbuy-ai-workbench" hidden>
-      <p>Discovering High-Growth Opportunities with Platform</p>
+      <p class="story">Discovering High-Growth Opportunities with Platform</p>
+      <video class="shot wide" src="Assets/BestBuy/BestBuy%20workbench.mp4" controls muted loop playsinline preload="metadata"></video>
+      <img class="shot wide" src="Assets/BestBuy/Son%20AI%20demo%20-%20BestBuy.jpg" alt="BestBuy AI Workbench">
     </article>
     <article data-slug="applicare" hidden>
-      <img class="shot wide" src="Assets/AppliCare/AppliCarewiewframes.jpg" alt="AppliCare wireframes">
+      <img class="shot wide" src="Assets/AppliCare/Frame%203001.jpg" alt="AppliCare overview">
+      <p class="story">This was my first UI/UX project, back in my master's. Before joining, I went through the list of topics, and one of them had a term I'd never come across: digital twin. I had no idea what it meant, which is exactly why it caught my attention. It's good to learn something you don't know yet. The project turned out to be the most fun I've had on a project, and honestly, I still think it's the best way to work. My teammates were kind and open, and gave me plenty of room to try things out.</p>
+      <img class="shot wide" src="Assets/AppliCare/vibe1.jpg" alt="AppliCare mood">
+      <img class="shot wide" src="Assets/AppliCare/AppliCareBrand.jpg" alt="AppliCare brand identity">
+      <p class="story">AppliCare isn't only about monitoring how your home appliances are doing. It's about what comes next. Is it broken? What part? Can I fix it myself? If not, where do I take it? And if it's really beyond repair, where can I recycle it, or trade it in for a new one?</p>
+      <img class="shot wide" src="Assets/AppliCare/AppliCareUserFlow.jpg" alt="AppliCare user flow">
+      <div class="story">
+        <p>Once the flow made sense to me, turning it into screens got a lot easier. I started with low-fi to make sure the flow actually worked, then moved on to high-fi. For the visual direction, I looked at the home appliance apps out there. Almost all of them felt warm and cozy, but our users are young and style-conscious, so I went the other way: lemon yellow against black, for a little clash. The logo came together quickly too. I merged the letters A and C, and the shape ended up looking like a wrench, which happened to match exactly what the app is about.</p>
+        <p>This project let me experience a product being built from nothing, and fast. That's exactly the kind of experience I was looking for.</p>
+      </div>
       <img class="shot wide" src="Assets/AppliCare/AppliCareResults.jpg" alt="AppliCare results">
+    </article>
+    <article data-slug="about" hidden>
+      <div class="story">
+        <p>Zhiying is a designer at the intersection of AI and human experience. With a background in visual communication and hands-on experience building AI platforms, she brings both creative ideation and systematic thinking to product design challenges.</p>
+        <p>For creative projects, please access <a href="https://www.zhiyingd.com" target="_blank" rel="noopener">www.zhiyingd.com</a></p>
+      </div>
     </article>
   </section>
 </div>
